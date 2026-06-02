@@ -1,0 +1,43 @@
+=================================================
+HOW TO SETUP THE BLOOD DONOR FINDER PROJECT
+=================================================
+
+Hi! Follow these simple steps to run this project on your Windows computer:
+
+STEP 1: INSTALL XAMPP
+-------------------------------------------------
+1. Download and install XAMPP for Windows (if you don't have it already).
+2. During installation, you only need Apache, MySQL, and PHP.
+
+STEP 2: MIGRATE THE PROJECT
+-------------------------------------------------
+1. Copy this entire "BloodLink" folder.
+2. Go to your C: Drive, open "xampp", then open the "htdocs" folder.
+   (Path: C:\xampp\htdocs\)
+3. Paste the "BloodLink" folder inside htdocs.
+
+STEP 3: START THE SERVERS
+-------------------------------------------------
+1. Open the XAMPP Control Panel.
+2. Click the "Start" button next to "Apache" (Wait for it to turn Green).
+3. Click the "Start" button next to "MySQL" (Wait for it to turn Green).
+
+STEP 4: SETUP THE DATABASE
+-------------------------------------------------
+1. In the XAMPP Control Panel, click the "Admin" button next to MySQL.
+2. This will open "phpMyAdmin" in your internet browser.
+3. Click the "SQL" tab at the top of the browser screen.
+4. Open the "database.sql" file from the BloodLink folder in Notepad.
+5. Copy ALL the text inside "database.sql".
+6. Paste it into the blank box in the phpMyAdmin SQL tab.
+7. Click the "Go" button at the bottom right.
+   (You will see a green success message and your database is now ready!)
+
+STEP 5: RUN THE WEBSITE
+-------------------------------------------------
+1. Open a new tab in your internet browser.
+2. Type exactly this address into the top search bar:
+   http://localhost/BloodLink/index.php
+3. Hit Enter!
+
+Have fun!
